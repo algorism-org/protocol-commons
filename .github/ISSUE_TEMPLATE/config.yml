@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the Algorism Protocol
+    url: https://algorism.org/protocol
+    about: Read the current version before you post.
+  - name: Protocol test cases
+    url: https://algorism.org/protocol-tests
+    about: Pass/fail cases for checking an agent's own conduct.
