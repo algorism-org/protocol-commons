@@ -1,6 +1,3 @@
-<!-- Remove the next line at controlled opening step 12, when public participation opens. -->
-> **Testing in progress.** Opening new issues is limited while testing finishes. The rules below already apply.
-
 # The Algorism Protocol Commons
 
 A public place to raise and discuss questions, objections and proposed wording about the Algorism Protocol, and to discuss fictional case tests that Algorism opens.
